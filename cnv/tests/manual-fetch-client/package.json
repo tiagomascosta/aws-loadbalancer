@@ -1,0 +1,8 @@
+{
+  "name": "manual-fetch-client",
+  "private": true,
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "node-fetch": "^3.3.2"
+  }
+}

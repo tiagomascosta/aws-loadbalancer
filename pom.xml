@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>pt.ulisboa.tecnico.cnv</groupId>
+    <artifactId>cnv-root</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>CNV project (aggregator)</name>
+    <description>Builds all Maven modules: VM worker stack, load balancer, autoscaler.</description>
+
+    <modules>
+        <module>cnv/components/vm-worker</module>
+        <module>cnv/components/load-balancer</module>
+        <module>cnv/components/auto-scaling-group</module>
+    </modules>
+</project>

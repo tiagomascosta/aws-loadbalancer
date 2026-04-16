@@ -1,0 +1,44 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Maven
+**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS / junk
+.DS_Store
+Thumbs.db
+
+# Python (legacy local tooling)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node (optional test harness under cnv/tests)
+node_modules/
+npm-debug.log*
+
+# Runtime / local outputs
+output/
+*.log
+
+# EC2 instance ids written by scripts (machine-specific)
+cnv/scripts/instance.id
+cnv/scripts/instanceVM.id
+cnv/scripts/instanceLB.dns
+cnv/scripts/instanceVM.dns
+cnv/scripts/instanceLB.id
